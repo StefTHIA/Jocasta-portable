@@ -1,0 +1,14 @@
+ffmpeg et ffprobe — code source (licence GPL v3)
+
+Jocasta fournit ffmpeg.exe et ffprobe.exe tels quels, sans modification, issus de la compilation « ffmpeg-n9.1-latest-win64-gpl-9.1 »
+publiée par BtbN : https://github.com/BtbN/FFmpeg-Builds/releases
+
+Code source correspondant :
+  - FFmpeg (branche release/9.1) : https://github.com/FFmpeg/FFmpeg/tree/release/9.1
+  - Scripts de compilation et bibliothèques utilisées : https://github.com/BtbN/FFmpeg-Builds
+  - Site officiel : https://ffmpeg.org/download.html
+
+Sur simple demande (via l'onglet Issues du dépôt GitHub de téléchargement de Jocasta), une copie
+du code source correspondant peut être fournie gratuitement pendant au moins 3 ans.
+
+Texte complet de la licence : ffmpeg-LICENSE.txt (dans ce dossier).
