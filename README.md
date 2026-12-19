@@ -1,6 +1,6 @@
 # 🦉 Jocasta
 
-**Une appli Windows gratuite et portable pour télécharger des vidéos et de la musique, pensée pour la famille.**
+**Une appli Windows gratuite et portable pour télécharger des vidéos et de la musique, pour un usage strictement privé.**
 
 🇬🇧 *A free, portable Windows app to download videos and music for the family. The interface is available in English (FR / EN switch at the top right).*
 
@@ -40,17 +40,28 @@ Clique sur **« Informations complémentaires »**, puis sur **« Exécuter quan
 - Interface en français ou en anglais (pilule FR / EN en haut à droite). *Also available in English.*
 - Aucun compte, aucune publicité, aucune donnée envoyée.
 
-## ⚖️ Cadre légal (France)
+## ⚖️ Autorisation légale (France)
 
-Jocasta est un outil : c'est l'usage qui compte. Télécharger une vidéo pour la regarder chez soi est **toléré pour un usage privé**, à certaines conditions. Ce résumé n'est pas un avis juridique.
+Jocasta est un outil de **copie privée**, réservé à un **usage strictement privé**. La loi française autorise, sans l'accord de l'auteur, les copies « réalisées à partir d'une source licite et strictement réservées à l'usage privé du copiste » ([Code de la propriété intellectuelle, art. L122-5, 2°, cité par ARTCENA](https://www.artcena.fr/artcena-juridique/droits-dauteurs-et-droits-voisins/droit-dauteur/exceptions-au-droit-dauteur)). « Usage privé du copiste » veut dire : la personne qui fait la copie, pour elle-même. Ce résumé n'est pas un avis juridique.
 
-- **Copie privée :** la loi autorise une copie strictement réservée à l'usage privé du copiste et de sa famille ([Code de la propriété intellectuelle, art. L122-5, 2°](https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069414/)), à partir d'une **source licite**.
-- **Copier un streaming licite :** le Conseil d'État a jugé que copier pour soi une vidéo diffusée légalement en streaming relève de la copie privée ([CE, 27 novembre 2019, n° 425595](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2019-11-27/425595)).
-- **Jamais depuis une source pirate :** une copie faite depuis une source illicite n'est pas une copie privée ([CJUE, 10 avril 2014, ACI Adam, C-435/12](https://curia.europa.eu/juris/liste.jsf?num=C-435/12)).
-- **Pas de contournement de DRM :** Jocasta ne copie pas les contenus protégés (Netflix, Disney+, achats ou locations en ligne…).
-- **Pas de partage des fichiers :** les fichiers téléchargés restent pour toi. Pour partager, envoie le lien d'origine.
-- **Conditions de YouTube :** elles interdisent le téléchargement sauf s'il est expressément autorisé ou conforme à la loi applicable ([conditions d'utilisation](https://www.youtube.com/t/terms)). C'est une règle de contrat, pas une infraction pénale en soi.
-- Plus d'infos : [Téléchargement illégal : quelles sont les règles ? (service-public.fr)](https://www.service-public.gouv.fr/particuliers/vosdroits/F32108)
+**✓ Autorisé**
+- Copier une vidéo ou une musique **diffusée légalement** (chaîne officielle, contenu publié par son auteur) pour la regarder ou l'écouter vous-même.
+- Garder la copie sur vos appareils (PC, NAS personnel, téléphone, lecteur MP3, autoradio).
+- Partager le **lien d'origine** (c'est ce que fait le bouton Partager de Jocasta).
+- Réutiliser les contenus sous licence libre (Creative Commons) en respectant leur licence.
+
+**✕ Interdit**
+- Copier depuis une **source pirate**.
+- **Contourner une protection** (DRM) : Netflix, Disney+, films achetés ou loués… Jocasta ne le fait pas.
+- **Donner, envoyer, vendre ou mettre en ligne** les fichiers téléchargés, même gratuitement.
+- Diffuser les fichiers en public.
+
+**Jurisprudence**
+- [Conseil d'État, 27 novembre 2019, n° 425595](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2019-11-27/425595) : décision sur la **rémunération pour copie privée** (taxe sur les tablettes). Le Conseil d'État y relève qu'« un contenu faisant l'objet d'une diffusion licite en flux ne constituait pas, en soi, une contrefaçon ». Elle va dans le sens de la copie privée d'un streaming légal, mais n'autorise pas directement les logiciels de téléchargement.
+- [CJUE, 10 avril 2014, ACI Adam, C-435/12](https://curia.europa.eu/juris/liste.jsf?num=C-435/12) : une copie faite à partir d'une source illicite n'est pas une copie privée.
+- [Conditions d'utilisation de YouTube](https://www.youtube.com/t/terms) : elles interdisent le téléchargement sauf s'il est autorisé par YouTube ou par la loi applicable. C'est un contrat entre vous et YouTube, à respecter aussi.
+
+**🌍 Hors de France** : ces règles sont celles du droit français. Si vous utilisez Jocasta dans un autre pays, c'est à vous de respecter la loi de votre pays.
 
 ## 📜 Licences des composants
 
