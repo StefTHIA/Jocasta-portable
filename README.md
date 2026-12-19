@@ -2,6 +2,8 @@
 
 **Une appli Windows gratuite et portable pour télécharger des vidéos et de la musique, pensée pour la famille.**
 
+🇬🇧 *A free, portable Windows app to download videos and music for the family. The interface is available in English (FR / EN switch at the top right).*
+
 Colle un lien, choisis Vidéo (MP4) ou Musique (MP3, M4A, Opus, FLAC), clique sur Télécharger. C'est tout.
 
 > Je ne suis pas développeur. Je ne sais même pas coder. Mais avec l'IA comme maître d'apprentissage, je fabrique des applications pour me simplifier la vie… et je les partage avec vous, gratuitement.
@@ -35,6 +37,7 @@ Clique sur **« Informations complémentaires »**, puis sur **« Exécuter quan
 - « Ma bibliothèque » : miniatures ou vue détails, filtres, tags, partage du lien (WhatsApp, Gmail, e-mail, SMS), retéléchargement.
 - Enregistrement sur le PC ou sur un NAS Synology.
 - Mises à jour des outils proposées automatiquement.
+- Interface en français ou en anglais (pilule FR / EN en haut à droite). *Also available in English.*
 - Aucun compte, aucune publicité, aucune donnée envoyée.
 
 ## ⚖️ Cadre légal (France)
