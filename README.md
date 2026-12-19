@@ -16,6 +16,8 @@ Colle un lien, choisis Vidéo (MP4) ou Musique (MP3, M4A, Opus, FLAC), clique su
 
 Toutes les versions sont sur la page [Releases](https://github.com/StefTHIA/Jocasta-portable/releases). L'empreinte SHA-256 de chaque zip est indiquée dans sa release.
 
+🔏 [Code signing policy](#-code-signing-policy) · [Confidentialité](#-confidentialité-privacy-policy)
+
 ## 🚀 Installation (rien à installer)
 
 1. Décompresse le zip où tu veux (Documents, clé USB…).
@@ -61,6 +63,32 @@ Jocasta s'appuie sur des logiciels libres, fournis sans modification. Leurs lice
 | [ffmpeg](https://ffmpeg.org) (compilation [BtbN](https://github.com/BtbN/FFmpeg-Builds)) | Conversion audio et vidéo | GPL v3 |
 
 **Code source de ffmpeg (GPL v3) :** [FFmpeg](https://github.com/FFmpeg/FFmpeg) et les [scripts de compilation BtbN](https://github.com/BtbN/FFmpeg-Builds). La branche exacte est indiquée dans `LICENCES/ffmpeg-CODE-SOURCE.txt`. Une copie du code source correspondant peut aussi être demandée via l'onglet [Issues](https://github.com/StefTHIA/Jocasta-portable/issues).
+
+## 🔏 Code signing policy
+
+Free code signing provided by [SignPath.io](https://signpath.io), certificate by [SignPath Foundation](https://signpath.org).
+
+> ℹ️ La demande de signature auprès de SignPath Foundation est en cours. Tant qu'elle n'est pas acceptée, l'exe n'est pas encore signé (voir l'avertissement SmartScreen ci-dessus).
+
+- **Ce qui est signé :** seulement `Jocasta.exe`, construit automatiquement par GitHub Actions à partir du code de ce dépôt, jamais sur un PC personnel.
+- **Ce qui n'est pas signé par Jocasta :** yt-dlp, Deno et ffmpeg sont fournis sans modification. Ils gardent la signature (ou l'absence de signature) de leurs auteurs, et leur empreinte SHA-256 officielle est vérifiée pendant la construction.
+- **Approbation :** chaque version signée est approuvée à la main. Les comptes GitHub et SignPath sont protégés par une authentification à deux facteurs.
+
+| Rôle | Membre |
+|---|---|
+| Auteur (committer) | [StefTHIA](https://github.com/StefTHIA) |
+| Relecteur (reviewer) | [StefTHIA](https://github.com/StefTHIA) |
+| Approbateur (approver) | [StefTHIA](https://github.com/StefTHIA) |
+
+## 🔒 Confidentialité (privacy policy)
+
+Jocasta n'a ni compte, ni publicité, ni statistiques : aucune donnée personnelle n'est collectée ni envoyée à l'auteur. L'appli se connecte seulement :
+
+- aux sites dont tu colles le lien, pour lire et télécharger la vidéo ou la musique (via yt-dlp) ;
+- à GitHub, pour vérifier s'il existe une nouvelle version de yt-dlp ou de Deno (au plus une fois par jour) et la télécharger si tu acceptes ;
+- à ton NAS Synology, seulement si tu l'as configuré.
+
+Tes réglages, ton historique et ta bibliothèque restent sur ton PC.
 
 ## 💬 Un souci, une idée ?
 
