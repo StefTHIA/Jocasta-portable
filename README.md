@@ -4,7 +4,7 @@
 
 🇬🇧 *A free, portable Windows app to organize, tag and find your videos and music, for strictly private use. The interface is available in English (FR / EN switch at the top right).*
 
-Une bibliothèque claire avec miniatures, tags et filtres, un tagueur de musique (pochette, titre, artiste, paroles), et le partage du lien d'origine plutôt que du fichier. Jocasta peut aussi enregistrer une vidéo ou sa musique à partir d'un lien, pour votre usage privé (voir les règles plus bas).
+Une bibliothèque claire avec miniatures, tags et filtres, un tagueur de musique (pochette, titre, artiste, paroles), et le partage du lien d'origine plutôt que du fichier.
 
 > Je ne suis pas développeur. Je ne sais même pas coder. Mais avec l'IA comme maître d'apprentissage, je fabrique des applications pour me simplifier la vie… et je les partage avec vous, gratuitement.
 >
@@ -36,7 +36,7 @@ Clique sur **« Informations complémentaires »**, puis sur **« Exécuter quan
 - « Ma bibliothèque » : miniatures ou vue détails, recherche, filtres Musique / Vidéo, tags.
 - Tagueur de musique intégré : titre, artiste, image de pochette, tags, et paroles (synchronisées quand c'est possible) qui s'affichent quand vos lecteurs le permettent : téléphone, voiture, baladeur… Les paroles sont écrites dans le fichier et dans un fichier .lrc à côté.
 - Partage du **lien d'origine** (WhatsApp, Gmail, e-mail, SMS), jamais du fichier.
-- Historique, et enregistrement d'une vidéo (MP4) ou de sa musique (MP3, M4A, Opus, FLAC) à partir d'un lien, pour votre usage privé.
+- Historique de vos fichiers.
 - Rangement sur le PC ou sur un NAS Synology.
 - Mises à jour des outils proposées automatiquement.
 - Interface en français ou en anglais (pilule FR / EN en haut à droite). *Also available in English.*
