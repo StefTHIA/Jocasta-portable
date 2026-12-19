@@ -10,7 +10,7 @@ Colle un lien, choisis Vidéo (MP4) ou Musique (MP3, M4A, Opus, FLAC), clique su
 >
 > Ici, pas de vente ni d'abonnement caché. Juste des applis nées d'un besoin du quotidien, créées par plaisir, et des vidéos pour vous montrer comment vous en servir.
 >
-> ▶ Ma chaîne YouTube : [@stephanethia](https://www.youtube.com/@stephanethia)
+> ▶ Ma chaîne YouTube : [@JedIApps](https://www.youtube.com/@JedIApps)
 
 ## ⬇️ Télécharger
 
