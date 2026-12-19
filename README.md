@@ -36,9 +36,10 @@ Clique sur **« Informations complémentaires »**, puis sur **« Exécuter quan
 - Vidéo en MP4 (choix de la qualité) ou musique seule (MP3, M4A, Opus, FLAC), avec pochette, titre, artiste et tags.
 - « Ma bibliothèque » : miniatures ou vue détails, filtres, tags, partage du lien (WhatsApp, Gmail, e-mail, SMS), retéléchargement.
 - Enregistrement sur le PC ou sur un NAS Synology.
+- Tagueur de musique intégré : titre, artiste, image de pochette, tags, et paroles (synchronisées quand c'est possible) qui s'affichent quand vos lecteurs le permettent : téléphone, voiture, baladeur… Les paroles sont écrites dans le fichier et dans un fichier .lrc à côté.
 - Mises à jour des outils proposées automatiquement.
 - Interface en français ou en anglais (pilule FR / EN en haut à droite). *Also available in English.*
-- Aucun compte, aucune publicité, aucune donnée envoyée.
+- Aucun compte, aucune publicité, aucune donnée personnelle envoyée (pour les paroles, seuls le titre, l'artiste et la durée du morceau sont envoyés à LRCLIB).
 
 ## ⚖️ Autorisation légale (France)
 
